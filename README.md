@@ -1,5 +1,7 @@
 # hashicorp/setup-copywrite
 
+GitHub Action for downloading and installing the copywrite CLI
+
 Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at [https://github.com/hashicorp/setup-copywrite](https://github.com/hashicorp/setup-copywrite).
 
 ## Versions
