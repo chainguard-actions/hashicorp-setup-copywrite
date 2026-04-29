@@ -1,6 +1,12 @@
 # hashicorp/setup-copywrite
 
-Hardened GitHub Action by [Chainguard](https://www.chainguard.dev).
+Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at [https://github.com/hashicorp/setup-copywrite](https://github.com/hashicorp/setup-copywrite).
+
+## Versions
+
+| Version | Tag | Upstream commit |
+|---------|-----|-----------------|
+| v1.1.3 | [`v1.1.3`](https://github.com/chainguard-actions/setup-copywrite/tree/v1.1.3) | — |
 
 ## Privacy
 
