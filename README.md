@@ -1,6 +1,6 @@
 # hashicorp/setup-copywrite
 
-GitHub Action for downloading and installing the copywrite CLI
+setup-copywrite downloads, installs, and configures the copywrite CLI tool
 
 Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at [https://github.com/hashicorp/setup-copywrite](https://github.com/hashicorp/setup-copywrite).
 
