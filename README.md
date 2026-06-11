@@ -8,7 +8,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 | Version | Tag | Upstream commit |
 |---------|-----|-----------------|
-| v1.1.3 | [`v1.1.3`](https://github.com/chainguard-actions/hashicorp-setup-copywrite/tree/v1.1.3) | — |
+| v1.1.3 | [`v1.1.3`](https://github.com/chainguard-actions/hashicorp-setup-copywrite/tree/v1.1.3) | [`32638da`](https://github.com/hashicorp/setup-copywrite/commit/32638da2d4e81d56a0764aa1547882fc4d209636) |
 
 ## Privacy
 
